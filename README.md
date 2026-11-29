@@ -1,6 +1,6 @@
 # OWASP ACS Policy Engine (`v1.0.0`)
 
-**Agent Bill of Materials (AgBOM) AST Scanner & Cryptographic Call-Graph Enforcer**
+**Agent Bill of Materials (AgBOM) AST Scanner & Cryptographic Call Graph Enforcer**
 
 ![Architecture](https://img.shields.io/badge/OWASP-Agent_Control_Standard-00ff9d?style=flat-square)
 ![Cryptography](https://img.shields.io/badge/Tokens-Ed25519_Macaroons-ff3366?style=flat-square)
